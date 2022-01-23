@@ -1,6 +1,3 @@
-<h1>WIKI</h1>
-
-***
 
 # Dobrodošli na Mr Robot wiki strani 
 
